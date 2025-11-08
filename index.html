@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <canvas id="matrix"></canvas>
+    <nav class="navegacao">
+        <ul class="menu">
+            <li>
+                <a class="menu-link" href="#inicio">Inicio</a>
+            </li>
+            <li>
+                <a class="menu-link" href="#sobre">Sobre</a>
+            </li>
+            <li>
+                <a class="menu-link" href="#projetos">Projetos</a>
+            </li>
+            <li>
+                <a class="menu-link" href="#contato">Contato</a>
+            </li>
+            <div class="toggle-container">
+  <input type="checkbox" id="toggle-tema">
+  <label for="toggle-tema" class="toggle-btn">
+    <span class="knob">
+      <img id="icone-tema" src="sol.png" alt="ícone do tema">
+    </span>
+  </label>
+</div>
+
+
+        </ul>
+    </nav>
+    <main id="inicio" class="cabecalho">
+        <div class="box-perfil">
+            <img class="foto-perfil" src="WhatsApp Image 2025-11-03 at 21.34.53.jpeg" alt="">
+            <h1 class="txt-nome"><span id="nome">Matheus Ferreira Belthodo</span><span class="cursor">|</span></h1>
+            <p>Full Stack Developer</p>
+        </div>
+    </main>
+    <section id="sobre" class="sobre">
+        <h2 class="sobre-titulo">Sobre Mim</h2>
+        <div class="sobre-caixa">
+            <p class="sobre-texto">
+                Olá! Meu nome é Matheus Ferreira Belthodo e sou desenvolvedor Full Stack, apaixonado por tecnologia,
+                aprendizado constante e criação de soluções que realmente fazem a diferença.
+
+                Tenho experiência no desenvolvimento de aplicações front-end e back-end, sempre buscando escrever
+                códigos limpos, eficientes e de fácil manutenção. Gosto de transformar ideias em projetos funcionais,
+                unindo design, performance e boas práticas de programação.
+
+                Trabalho com tecnologias como JavaScript, HTML, CSS e bancos de dados SQL, além de
+                estar sempre explorando novas ferramentas e frameworks para aprimorar meus projetos.
+
+                Meu objetivo é continuar evoluindo como desenvolvedor, contribuindo em times colaborativos e entregando
+                produtos que impactem positivamente os usuários.
+            </p>
+        </div>
+    </section>
+    <section id="projetos" class="projetos">
+        <h2 class="projetos-titulo">Projetos</h2>
+        <div class="projetos-caixa">
+            <div class="projetos-card">
+                <img src="image 9.png" alt="" class="image-projeto">
+                <div class="box-espaco">
+                    <h3 class="info-projeto">Loja Esportiva</h3>
+                    <p class="paragrafo-projeto">Criei um site de uma loja esportiva com meus primeiros códigos em
+                        Javascript</p>
+                </div>
+            </div>
+            <div class="projetos-card">
+                <img src="image 10.png" alt="" class="image-projeto">
+                <div class="box-espaco">
+                    <h3 class="info-projeto">BitMap</h3>
+                    <p class="paragrafo-projeto">Site criado com o intuito de aprimorar e aprender mais sobre o DISPLAY
+                        FLEX</p>
+                </div>
+            </div>
+            <div class="projetos-card">
+                <img src="image 11.png" alt="" class="image-projeto">
+                <div class="box-espaco">
+                    <h3 class="info-projeto">Site de Apartamentos</h3>
+                    <p class="paragrafo-projeto">Site criado com o objetivo de treinar mais Display Felx e Position.</p>
+                </div>
+            </div>
+            <div class="projetos-card">
+                <img src="Rectangle 11.png" alt="" class="image-projeto">
+                <div class="box-espaco">
+                    <h3 class="info-projeto">Galery</h3>
+                    <p class="paragrafo-projeto">Testando conhecimentos de Display Grid</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contato" class="contato">
+        <h2 class="contato-titulo">Entre em Contato</h2>
+        <form class="form-caixa">
+            <div class="grupo-form">
+                <input placeholder="Nome" class="campo-form">
+            </div>
+            <div class="grupo-form">
+                <textarea class="campo-form" placeholder="Digite sua Menssagem"></textarea>
+            </div>
+            <button type="submit" class="btn-form">Enviar WhatsApp</button>
+        </form>
+    </section>
+    <script src="particles.js"></script>
+</body>
+
+</html>
